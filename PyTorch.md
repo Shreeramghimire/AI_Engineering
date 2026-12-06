@@ -1255,7 +1255,7 @@ Adding **more hidden layers** (not just more neurons in one layer) creates a **d
 
 **Key advantages of depth over width:**
 
-- Often improves performance, and can reduce overfitting, compared with just widening a single hidden layer
+- Often improves performance and can reduce overfitting, compared with just widening a single hidden layer
 - Hidden layers can have **different numbers of neurons**, enabling more complex decision functions
 - More parameter-efficient: depth reuses features across layers
 
