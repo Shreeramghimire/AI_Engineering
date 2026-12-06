@@ -729,7 +729,7 @@ loss_fn = nn.BCEWithLogitsLoss()       # applies sigmoid + BCE internally
 
 ## Part 6 Logistic Regression in PyTorch (Spam Detection)
 
-Now we put Parts 3–5 together. Cross-entropy loss tells the computer how good or bad its guess is compared with the true answer (spam or not spam): if the guess is close to the truth, the loss is low; if it's far off, the loss is high and the model needs to learn more. In PyTorch, we create a simple model that predicts probabilities, use cross-entropy to measure errors, and use an optimizer to update the model's parameters until it classifies emails correctly.
+Now we put Parts 3–5 together. Cross-entropy loss tells the computer how good or bad its guess is compared with the true answer (spam or not spam): if the guess is close to the truth, the loss is low; if it's far off, the loss is high, and the model needs to learn more. In PyTorch, we create a simple model that predicts probabilities, use cross-entropy to measure errors, and use an optimizer to update the model's parameters until it classifies emails correctly.
 
 A logistic regression model is:
 
@@ -793,7 +793,7 @@ for epoch in range(num_epochs):
 
 ### 6.3 Prediction after training
 
-After training, predicted probabilities are converted into class predictions using a threshold (commonly 0.5, see Section 3.6):
+After training, predicted probabilities are converted into class predictions using a threshold (commonly 0.5; see Section 3.6):
 
 ```python
 with torch.no_grad():
