@@ -448,7 +448,7 @@ The model computes $z = 2.5$ for a particular email. Applying the sigmoid:
 
 $$\sigma(2.5) = \frac{1}{1 + e^{-2.5}} \approx 0.924$$
 
-**Interpretation:** there's a 92.4% probability this email is spam.
+**Interpretation:** There's a 92.4% probability this email is spam.
 
 | Email | $z$ (raw score) | $\sigma(z)$ | Interpretation |
 |---|---:|---:|---|
