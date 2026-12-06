@@ -326,7 +326,7 @@ with torch.no_grad():
     print(f'Predicted [weight, sweetness]: {prediction.numpy()}')
 ```
 
-> **What to expect:** the loss falls quickly at first and then keeps shrinking slowly. The targets are large (hundreds) and the learning rate is small, so the loss will still be well above zero after 5000 epochs. This is fine for a demo; scaling the data or raising the learning rate would speed things up.
+> **What to expect:** the loss falls quickly at first and then keeps shrinking slowly. The targets are large (hundreds) and the learning rate is low, so the loss will still be well above zero after 5000 epochs. This is fine for a demo; scaling the data or raising the learning rate would speed things up.
 
 ---
 
