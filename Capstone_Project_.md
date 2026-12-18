@@ -1533,7 +1533,7 @@ The lab's own advice points the same way: repeat the evaluation with a **labeled
 
 ### 5.3 Speed and Resource Usage
 
-Accuracy is only one dimension. A fair timing needs a warm-up run, repeated measurements, and (on a GPU) a synchronization before reading the clock.
+Accuracy is only one dimension. Fair timing needs a warm-up run, repeated measurements, and (on a GPU) a synchronization before reading the clock.
 
 ```python
 import time
