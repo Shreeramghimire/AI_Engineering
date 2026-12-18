@@ -1149,7 +1149,7 @@ Image (64×64×3) → CNN backbone → feature map → tokens → + position →
 | **Frozen backbone** | Only the new layers on top | Small dataset, quick results |
 | **Fine-tuning** | New layers, plus some or all backbone layers (unfrozen) | More data, or a task that differs from the original |
 
-Benefits: **faster training, less data needed, and often better performance**. In our project the backbone is the **CNN we trained ourselves** (Part 2). An ImageNet model is the other common choice:
+Benefits: **faster training, less data needed, and often better performance**. In our project, the backbone is the **CNN we trained ourselves** (Part 2). An ImageNet model is the other common choice:
 
 ```python
 # Keras: an ImageNet-pretrained backbone without its classifier
