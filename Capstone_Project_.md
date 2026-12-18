@@ -1025,11 +1025,11 @@ The lab downloads two **pre-trained 20-epoch CNNs** (one per framework) and eval
 **Reading the results:**
 
 - **Keras CNN:** never raises a false alarm (precision 1.0000), but it misses 45 agricultural tiles (recall 0.9850). All of its 45 errors are false negatives, so it tends to **under-count farmland**.
-- **PyTorch CNN:** makes only 7 errors in total (5 false positives, 2 false negatives), so it is more balanced and has the higher accuracy, recall, and F1.
+- **PyTorch CNN:** makes only 7 errors in total (5 false positives, 2 false negatives), so it is more balanced and has higher accuracy, recall, and F1.
 - **ROC-AUC** is 1.0000 for both: ranked by probability, the two classes are almost perfectly separable. The Keras model's mistakes come from the 0.5 threshold, not from poor ranking, so choosing another threshold on a validation set could reduce its false negatives.
 - For our **precision-first** goal, the Keras CNN looks best on paper, but see the next section before drawing conclusions.
 
-> **Correction to the lab's answer key:** the lab states that the PyTorch model has 5 false negatives. With `agri` as the positive class, the matrix shows **5 false positives** (non-agri tiles predicted agri) and **2 false negatives**. In scikit-learn's confusion matrix the rows are the true labels.
+> **Correction to the lab's answer key:** the lab states that the PyTorch model has 5 false negatives. With `agri` as the positive class, the matrix shows **5 false positives** (non-agri tiles predicted agri) and **2 false negatives**. In scikit-learn's confusion matrix, the rows are the true labels.
 
 ### 3.5 Why These Numbers Are Not Test Scores
 
@@ -1091,7 +1091,7 @@ If the interval contains 0, the data do not show a clear difference.
 
 > **Hands-on labs for this part:** notebooks `07` (CNN + Vision Transformer in Keras) and `08` (CNN + Vision Transformer in PyTorch).
 
-CNNs are very good at **local** patterns. In this part we add a **Vision Transformer (ViT)** on top of our CNN to model **global** relationships, and we reuse the CNN we already trained as the starting point (transfer learning).
+CNNs are very good at **local** patterns. In this part, we add a **Vision Transformer (ViT)** on top of our CNN to model **global** relationships, and we reuse the CNN we already trained as the starting point (transfer learning).
 
 ### 4.1 From CNNs to Transformers
 
@@ -1110,7 +1110,7 @@ Vision Transformers take a different view. They treat an image as a **sequence o
 
 | Step | What happens |
 |---|---|
-| **1. Patchification** | The image is split into fixed-size patches (for example 16×16 pixels). Each patch is flattened and projected into a higher-dimensional vector |
+| **1. Patchification** | The image is split into fixed-size patches (for example, 16×16 pixels). Each patch is flattened and projected into a higher-dimensional vector |
 | **2. Positional encoding** | Transformers have no sense of space, so a position vector is added to each patch embedding to retain where the patch came from |
 | **3. Transformer encoder** | Stacked blocks of self-attention and feed-forward layers capture dependencies between all patches |
 | **4. Classification head** | A special **[CLS] token** (or a pooled output) is used for the final prediction |
